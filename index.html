@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منصة الأداء التعليمي - وزارة التعليم</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body { 
+            font-family: 'Tajawal', sans-serif; 
+            background: #f4f7f6;
+            background-image: url('https://www.transparenttextures.com/patterns/cubes.png');
+            min-height: 100vh;
+        }
+        :root {
+            --moe-green: #002b2d;
+            --moe-green-dark: #001a1b;
+            --moe-gold: #a6893a;
+            --moe-light: #f0f4f3;
+        }
+        .bg-moe { background-color: var(--moe-green); }
+        .text-moe { color: var(--moe-green); }
+        .border-moe { border-color: var(--moe-green); }
+        
+        .moe-btn-primary {
+            background: linear-gradient(135deg, var(--moe-green) 0%, var(--moe-green-dark) 100%);
+            color: white;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 43, 45, 0.3);
+            border-bottom: 3px solid var(--moe-gold);
+        }
+        .moe-btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 43, 45, 0.4);
+            filter: brightness(1.2);
+        }
+        
+        .moe-btn-secondary {
+            background: white;
+            color: var(--moe-green);
+            border: 2px solid var(--moe-green);
+            transition: all 0.3s ease;
+        }
+        .moe-btn-secondary:hover {
+            background: var(--moe-light);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.98);
+            backdrop-filter: blur(15px);
+            border: 1px solid rgba(0, 43, 45, 0.05);
+        }
+        
+        .moe-input {
+            background: #f9fbfb;
+            border: 2px solid #e1e8e8;
+            transition: border-color 0.3s ease;
+        }
+        .moe-input:focus {
+            border-color: var(--moe-gold);
+            outline: none;
+            background: white;
+            box-shadow: 0 0 10px rgba(166, 137, 58, 0.1);
+        }
+        
+        .animate-fade-in {
+            animation: fadeIn 0.5s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: var(--moe-green); border-radius: 10px; }
+        ::-webkit-scrollbar-thumb:hover { background: var(--moe-gold); }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "recharts": "https://esm.sh/recharts@^3.6.0",
+    "@supabase/supabase-js": "https://esm.sh/@supabase/supabase-js@^2.90.1",
+    "xlsx": "https://esm.sh/xlsx@^0.18.5",
+    "@google/genai": "https://esm.sh/@google/genai@^1.35.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+    <div id="root"></div>
+    <script type="module" src="index.tsx"></script>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
